@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lowfare — the cheapest way to go anywhere</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">Lowfare</div>
+  <nav><a href="#results">Deals</a><a href="#results">Alerts</a><a href="#results">Saved <span id="savedCount" class="badge">0</span></a></nav>
+</header>
+
+<section class="hero">
+  <h1>Find the cheapest way to go anywhere.</h1>
+  <p>Pick your budget. We show the lowest prices from your airport, with bag fees counted.</p>
+  <form id="search" class="searchbar">
+    <label>From<input id="from" value="Tel Aviv (TLV)" readonly></label>
+    <label>To<input id="to" placeholder="Anywhere" autocomplete="off"></label>
+    <label>Month
+      <select id="month"><option value="">Cheapest month</option><option value="01">January</option><option value="02">February</option><option value="03">March</option></select>
+    </label>
+    <label class="budget">Budget: <strong id="budgetVal">$250</strong>
+      <input id="budget" type="range" min="50" max="300" step="10" value="250">
+    </label>
+    <button type="submit" class="btn primary">Search deals</button>
+  </form>
+  <div class="chips" id="chips">
+    <button type="button" class="chip" data-f="direct" aria-pressed="false">Direct only</button>
+    <button type="button" class="chip" data-f="bag" aria-pressed="false">Bag included</button>
+    <button type="button" class="chip" data-f="short" aria-pressed="false">Under 4 hrs</button>
+    <button type="button" class="chip" data-f="saved" aria-pressed="false">Saved only</button>
+  </div>
+</section>
+
+<main id="results">
+  <div class="bar">
+    <h2 id="count">Loading deals…</h2>
+    <div class="controls">
+      <label class="sort">Sort
+        <select id="sort"><option value="price">Cheapest</option><option value="value">Best value</option><option value="duration">Shortest</option></select>
+      </label>
+      <div class="seg" role="group" aria-label="View">
+        <button type="button" id="viewCards" class="on" aria-pressed="true">Cards</button>
+        <button type="button" id="viewMap" aria-pressed="false">Map</button>
+      </div>
+    </div>
+  </div>
+  <p id="fresh" class="muted"></p>
+
+  <div id="cards" class="grid"></div>
+
+  <div id="mapWrap" class="mapwrap" hidden>
+    <div id="map" role="application" aria-label="Map of deals"></div>
+    <aside id="panel" class="panel"></aside>
+  </div>
+  <p id="empty" class="empty" hidden>No deals match. Try raising your budget or removing a filter.</p>
+  <p class="disclosure">We may earn a commission when you book through partner links, at no extra cost to you. Prices change often; always confirm on the booking site.</p>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
