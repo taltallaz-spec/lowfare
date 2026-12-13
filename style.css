@@ -1,6 +1,6 @@
 :root{--bg:#fbf7f1;--ink:#231a14;--mute:#6b5a4b;--line:#e8ddd0;--card:#fff;--acc:#b4390f;--acc-d:#8a2a0a;--good:#0a5a30;--good-bg:#dff3e7}
 *{box-sizing:border-box}
-body{margin:0;font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+body{margin:0;font-family:'DM Sans','Heebo',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
 a{color:var(--acc)}
 .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:18px 48px;background:#fff;border-bottom:1px solid var(--line)}
 .logo{font-size:22px;font-weight:800;letter-spacing:-.5px;color:var(--acc)}
@@ -60,3 +60,12 @@ main{max-width:1184px;margin:0 auto;padding:16px 48px 56px}
 .empty{text-align:center;padding:48px;color:var(--mute);font-size:17px}
 .disclosure{margin-top:32px;font-size:13px;color:var(--mute);max-width:720px}
 @media(max-width:700px){.top,main,.hero{padding-left:20px;padding-right:20px}}
+
+nav{align-items:center}
+.seg.lang{padding:3px}.seg.lang button{padding:6px 12px;font-size:13px}
+.seg.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+:lang(he) h1,:lang(he) h2,:lang(he) .price,:lang(he) .logo,:lang(he) .city,:lang(he) .searchbar label{letter-spacing:0}
+:lang(he) .searchbar label{text-transform:none;font-size:13px}
+[dir=rtl] #map{direction:ltr}
+[dir=rtl] .pin{direction:rtl}
+[dir=rtl] .panel,[dir=rtl] .card{text-align:right}

@@ -1,52 +1,66 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lowfare — the cheapest way to go anywhere</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="logo">Lowfare</div>
-  <nav><a href="#results">Deals</a><a href="#results">Alerts</a><a href="#results">Saved <span id="savedCount" class="badge">0</span></a></nav>
+  <nav>
+    <a href="#results" data-i18n="nav.deals">Deals</a>
+    <a href="#results" data-i18n="nav.alerts">Alerts</a>
+    <a href="#results"><span data-i18n="nav.saved">Saved</span> <span id="savedCount" class="badge">0</span></a>
+    <div class="seg lang" role="group" aria-label="Language / שפה">
+      <button type="button" id="langEN" lang="en" aria-pressed="true">EN</button>
+      <button type="button" id="langHE" lang="he" aria-pressed="false">HE</button>
+    </div>
+  </nav>
 </header>
 
 <section class="hero">
-  <h1>Find the cheapest way to go anywhere.</h1>
-  <p>Pick your budget. We show the lowest prices from your airport, with bag fees counted.</p>
+  <h1 data-i18n="hero.h1">Find the cheapest way to go anywhere.</h1>
+  <p data-i18n="hero.p">Pick your budget. We show the lowest prices from your airport, with bag fees counted.</p>
   <form id="search" class="searchbar">
-    <label>From<input id="from" value="Tel Aviv (TLV)" readonly></label>
-    <label>To<input id="to" placeholder="Anywhere" autocomplete="off"></label>
-    <label>Month
-      <select id="month"><option value="">Cheapest month</option><option value="01">January</option><option value="02">February</option><option value="03">March</option></select>
+    <label><span data-i18n="from">From</span><input id="from" readonly></label>
+    <label><span data-i18n="to">To</span><input id="to" data-i18n-ph="anywhere" placeholder="Anywhere" autocomplete="off"></label>
+    <label><span data-i18n="month">Month</span>
+      <select id="month">
+        <option value="" data-i18n="cheapestMonth">Cheapest month</option>
+      </select>
     </label>
-    <label class="budget">Budget: <strong id="budgetVal">$250</strong>
+    <label class="budget"><span data-i18n="budget">Budget</span> <strong id="budgetVal">$250</strong>
       <input id="budget" type="range" min="50" max="300" step="10" value="250">
     </label>
-    <button type="submit" class="btn primary">Search deals</button>
+    <button type="submit" class="btn primary" data-i18n="search">Search deals</button>
   </form>
   <div class="chips" id="chips">
-    <button type="button" class="chip" data-f="direct" aria-pressed="false">Direct only</button>
-    <button type="button" class="chip" data-f="bag" aria-pressed="false">Bag included</button>
-    <button type="button" class="chip" data-f="short" aria-pressed="false">Under 4 hrs</button>
-    <button type="button" class="chip" data-f="saved" aria-pressed="false">Saved only</button>
+    <button type="button" class="chip" data-f="direct" aria-pressed="false" data-i18n="chip.direct">Direct only</button>
+    <button type="button" class="chip" data-f="bag" aria-pressed="false" data-i18n="chip.bag">Bag included</button>
+    <button type="button" class="chip" data-f="short" aria-pressed="false" data-i18n="chip.short">Under 4 hrs</button>
+    <button type="button" class="chip" data-f="saved" aria-pressed="false" data-i18n="chip.saved">Saved only</button>
   </div>
 </section>
 
 <main id="results">
   <div class="bar">
-    <h2 id="count">Loading deals…</h2>
+    <h2 id="count">…</h2>
     <div class="controls">
-      <label class="sort">Sort
-        <select id="sort"><option value="price">Cheapest</option><option value="value">Best value</option><option value="duration">Shortest</option></select>
+      <label class="sort"><span data-i18n="sort">Sort</span>
+        <select id="sort">
+          <option value="price" data-i18n="sort.price">Cheapest</option>
+          <option value="value" data-i18n="sort.value">Best value</option>
+          <option value="duration" data-i18n="sort.duration">Shortest</option>
+        </select>
       </label>
       <div class="seg" role="group" aria-label="View">
-        <button type="button" id="viewCards" class="on" aria-pressed="true">Cards</button>
-        <button type="button" id="viewMap" aria-pressed="false">Map</button>
+        <button type="button" id="viewCards" class="on" aria-pressed="true" data-i18n="view.cards">Cards</button>
+        <button type="button" id="viewMap" aria-pressed="false" data-i18n="view.map">Map</button>
       </div>
     </div>
   </div>
@@ -55,11 +69,11 @@
   <div id="cards" class="grid"></div>
 
   <div id="mapWrap" class="mapwrap" hidden>
-    <div id="map" role="application" aria-label="Map of deals"></div>
+    <div id="map" role="application" aria-label="Map"></div>
     <aside id="panel" class="panel"></aside>
   </div>
-  <p id="empty" class="empty" hidden>No deals match. Try raising your budget or removing a filter.</p>
-  <p class="disclosure">We may earn a commission when you book through partner links, at no extra cost to you. Prices change often; always confirm on the booking site.</p>
+  <p id="empty" class="empty" hidden></p>
+  <p class="disclosure" data-i18n="disclosure">We may earn a commission when you book through partner links, at no extra cost to you. Prices change often; always confirm on the booking site.</p>
 </main>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
