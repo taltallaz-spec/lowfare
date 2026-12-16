@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:28:48.508027+00:00",
+  "generatedAt": "2026-12-16T05:29:04.395599+00:00",
   "origin": {
     "code": "TLV",
     "city": "Tel Aviv",
@@ -8,25 +8,26 @@
   },
   "deals": [
     {
-      "id": "TLV-NAP",
-      "dest": "NAP",
-      "city": "Naples",
-      "country": "Italy",
-      "lat": 40.8517746,
-      "lng": 14.2681244,
-      "price": 86,
+      "id": "TLV-BUD",
+      "dest": "BUD",
+      "city": "Budapest",
+      "country": "Hungary",
+      "lat": 47.497912,
+      "lng": 19.040235,
+      "price": 107,
       "avg90": null,
       "bagFee": null,
       "stops": 0,
       "duration": "3h 35m",
-      "depart": "2027-01-16",
-      "return": "2027-01-23",
+      "depart": "2027-01-25",
+      "return": "2027-02-02",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE2agcIARIDVExWcgcIARIDTkFQGh4SCjIwMjctMDEtMjNqBwgBEgNOQVByBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.532Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI1agcIARIDVExWcgcIARIDQlVEGh4SCjIwMjctMDItMDJqBwgBEgNCVURyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.005Z",
       "history": [
-        87,
-        86
+        130,
+        136,
+        107
       ]
     },
     {
@@ -41,36 +42,15 @@
       "bagFee": null,
       "stops": 0,
       "duration": "4h 25m",
-      "depart": "2026-12-27",
-      "return": "2027-01-05",
+      "depart": "2027-02-21",
+      "return": "2027-03-01",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI3agcIARIDVExWcgcIARIDTVhQGh4SCjIwMjctMDEtMDVqBwgBEgNNWFByBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.541Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTIxagcIARIDVExWcgcIARIDTVhQGh4SCjIwMjctMDMtMDFqBwgBEgNNWFByBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.007Z",
       "history": [
         108,
+        108,
         108
-      ]
-    },
-    {
-      "id": "TLV-KRK",
-      "dest": "KRK",
-      "city": "Krak\u00f3w",
-      "country": "Poland",
-      "lat": 50.0646501,
-      "lng": 19.9449799,
-      "price": 121,
-      "avg90": null,
-      "bagFee": null,
-      "stops": 0,
-      "duration": "3h 55m",
-      "depart": "2027-01-18",
-      "return": "2027-01-27",
-      "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE4agcIARIDVExWcgcIARIDS1JLGh4SCjIwMjctMDEtMjdqBwgBEgNLUktyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
-      "history": [
-        141,
-        121
       ]
     },
     {
@@ -85,12 +65,13 @@
       "bagFee": null,
       "stops": 0,
       "duration": "3h 55m",
-      "depart": "2027-01-02",
-      "return": "2027-01-08",
+      "depart": "2027-02-20",
+      "return": "2027-03-01",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTAyagcIARIDVExWcgcIARIDRkNPGh4SCjIwMjctMDEtMDhqBwgBEgNGQ09yBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTIwagcIARIDVExWcgcIARIDRkNPGh4SCjIwMjctMDMtMDFqBwgBEgNGQ09yBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.008Z",
       "history": [
+        121,
         121,
         121
       ]
@@ -102,7 +83,7 @@
       "country": "Italy",
       "lat": 45.440379,
       "lng": 12.3159547,
-      "price": 121,
+      "price": 125,
       "avg90": null,
       "bagFee": null,
       "stops": 0,
@@ -111,10 +92,11 @@
       "return": "2026-12-30",
       "source": "Google Flights",
       "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDVExWcgcIARIDVkNFGh4SCjIwMjYtMTItMzBqBwgBEgNWQ0VyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "foundAt": "2026-12-16T05:29:44.008Z",
       "history": [
         121,
-        121
+        121,
+        125
       ]
     },
     {
@@ -129,35 +111,37 @@
       "bagFee": null,
       "stops": 0,
       "duration": "2h 20m",
-      "depart": "2027-01-28",
-      "return": "2027-02-03",
+      "depart": "2027-01-22",
+      "return": "2027-01-28",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDVExWcgcIARIDQVRIGh4SCjIwMjctMDItMDNqBwgBEgNBVEhyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTIyagcIARIDVExWcgcIARIDQVRIGh4SCjIwMjctMDEtMjhqBwgBEgNBVEhyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.009Z",
       "history": [
         122,
+        133,
         133
       ]
     },
     {
-      "id": "TLV-BUD",
-      "dest": "BUD",
-      "city": "Budapest",
-      "country": "Hungary",
-      "lat": 47.497912,
-      "lng": 19.040235,
+      "id": "TLV-KRK",
+      "dest": "KRK",
+      "city": "Krak\u00f3w",
+      "country": "Poland",
+      "lat": 50.0646501,
+      "lng": 19.9449799,
       "price": 136,
       "avg90": null,
       "bagFee": null,
       "stops": 0,
-      "duration": "3h 35m",
-      "depart": "2026-12-31",
-      "return": "2027-01-06",
+      "duration": "3h 55m",
+      "depart": "2027-01-11",
+      "return": "2027-01-19",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTMxagcIARIDVExWcgcIARIDQlVEGh4SCjIwMjctMDEtMDZqBwgBEgNCVURyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDVExWcgcIARIDS1JLGh4SCjIwMjctMDEtMTlqBwgBEgNLUktyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.009Z",
       "history": [
-        130,
+        141,
+        121,
         136
       ]
     },
@@ -168,19 +152,20 @@
       "country": "Azerbaijan",
       "lat": 40.4092617,
       "lng": 49.8670924,
-      "price": 196,
+      "price": 190,
       "avg90": null,
       "bagFee": null,
       "stops": 0,
       "duration": "3h 05m",
-      "depart": "2027-01-08",
-      "return": "2027-01-17",
+      "depart": "2027-02-01",
+      "return": "2027-02-07",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA4agcIARIDVExWcgcIARIDR1lEGh4SCjIwMjctMDEtMTdqBwgBEgNHWURyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTAxagcIARIDVExWcgcIARIDR1lEGh4SCjIwMjctMDItMDdqBwgBEgNHWURyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.009Z",
       "history": [
         185,
-        196
+        196,
+        190
       ]
     },
     {
@@ -190,41 +175,20 @@
       "country": "France",
       "lat": 48.8575475,
       "lng": 2.3513765,
-      "price": 210,
+      "price": 208,
       "avg90": null,
       "bagFee": null,
       "stops": 0,
       "duration": "5h 15m",
-      "depart": "2027-01-25",
-      "return": "2027-02-03",
+      "depart": "2027-02-01",
+      "return": "2027-02-10",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI1agcIARIDVExWcgcIARIDT1JZGh4SCjIwMjctMDItMDNqBwgBEgNPUllyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTAxagcIARIDVExWcgcIARIDT1JZGh4SCjIwMjctMDItMTBqBwgBEgNPUllyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.009Z",
       "history": [
         198,
-        210
-      ]
-    },
-    {
-      "id": "TLV-MAD",
-      "dest": "MAD",
-      "city": "Madrid",
-      "country": "Spain",
-      "lat": 40.4167279,
-      "lng": -3.7032905,
-      "price": 218,
-      "avg90": null,
-      "bagFee": null,
-      "stops": 0,
-      "duration": "5h 25m",
-      "depart": "2027-01-11",
-      "return": "2027-01-17",
-      "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDVExWcgcIARIDTUFEGh4SCjIwMjctMDEtMTdqBwgBEgNNQURyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
-      "history": [
-        218,
-        218
+        210,
+        208
       ]
     },
     {
@@ -234,19 +198,20 @@
       "country": "T\u00fcrkiye",
       "lat": 41.0082376,
       "lng": 28.9783589,
-      "price": 219,
+      "price": 220,
       "avg90": null,
       "bagFee": null,
       "stops": 1,
       "duration": "9h 00m",
-      "depart": "2027-01-18",
-      "return": "2027-01-24",
+      "depart": "2027-02-08",
+      "return": "2027-02-14",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE4agcIARIDVExWcgcIARIDSVNUGh4SCjIwMjctMDEtMjRqBwgBEgNJU1RyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTA4agcIARIDVExWcgcIARIDSVNUGh4SCjIwMjctMDItMTRqBwgBEgNJU1RyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.010Z",
       "history": [
         219,
-        219
+        219,
+        220
       ]
     },
     {
@@ -261,12 +226,13 @@
       "bagFee": null,
       "stops": 0,
       "duration": "5h 30m",
-      "depart": "2026-12-21",
-      "return": "2026-12-30",
+      "depart": "2026-12-24",
+      "return": "2026-12-31",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDVExWcgcIARIDTEdXGh4SCjIwMjYtMTItMzBqBwgBEgNMR1dyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDVExWcgcIARIDTEdXGh4SCjIwMjYtMTItMzFqBwgBEgNMR1dyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.011Z",
       "history": [
+        226,
         226
       ]
     },
@@ -286,8 +252,9 @@
       "return": "2027-01-12",
       "source": "Google Flights",
       "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA0agcIARIDVExWcgcIARIDVklFGh4SCjIwMjctMDEtMTJqBwgBEgNWSUVyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.542Z",
+      "foundAt": "2026-12-16T05:29:44.011Z",
       "history": [
+        234,
         234,
         234
       ]
@@ -308,10 +275,34 @@
       "return": "2027-03-21",
       "source": "Google Flights",
       "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTE1agcIARIDVExWcgcIARIDUFJHGh4SCjIwMjctMDMtMjFqBwgBEgNQUkdyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.543Z",
+      "foundAt": "2026-12-16T05:29:44.011Z",
       "history": [
         240,
+        240,
         240
+      ]
+    },
+    {
+      "id": "TLV-JMK",
+      "dest": "JMK",
+      "city": "Mykonos",
+      "country": "Greece",
+      "lat": 37.4414601,
+      "lng": 25.3667218,
+      "price": 243,
+      "avg90": null,
+      "bagFee": null,
+      "stops": 1,
+      "duration": "8h 50m",
+      "depart": "2027-05-17",
+      "return": "2027-05-24",
+      "source": "Google Flights",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDVExWcgcIARIDSk1LGh4SCjIwMjctMDUtMjRqBwgBEgNKTUtyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.011Z",
+      "history": [
+        258,
+        244,
+        243
       ]
     },
     {
@@ -325,37 +316,39 @@
       "avg90": null,
       "bagFee": null,
       "stops": 1,
-      "duration": "8h 25m",
-      "depart": "2027-05-20",
+      "duration": "4h 25m",
+      "depart": "2027-05-23",
       "return": "2027-05-29",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA1LTIwagcIARIDVExWcgcIARIDSlRSGh4SCjIwMjctMDUtMjlqBwgBEgNKVFJyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.543Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA1LTIzagcIARIDVExWcgcIARIDSlRSGh4SCjIwMjctMDUtMjlqBwgBEgNKVFJyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.011Z",
       "history": [
         245,
+        244,
         244
       ]
     },
     {
-      "id": "TLV-JMK",
-      "dest": "JMK",
-      "city": "Mykonos",
-      "country": "Greece",
-      "lat": 37.4414601,
-      "lng": 25.3667218,
-      "price": 244,
+      "id": "TLV-MAD",
+      "dest": "MAD",
+      "city": "Madrid",
+      "country": "Spain",
+      "lat": 40.4167279,
+      "lng": -3.7032905,
+      "price": 253,
       "avg90": null,
       "bagFee": null,
-      "stops": 1,
-      "duration": "8h 50m",
-      "depart": "2027-05-17",
-      "return": "2027-05-24",
+      "stops": 0,
+      "duration": "5h 30m",
+      "depart": "2027-01-11",
+      "return": "2027-01-17",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDVExWcgcIARIDSk1LGh4SCjIwMjctMDUtMjRqBwgBEgNKTUtyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.543Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDVExWcgcIARIDTUFEGh4SCjIwMjctMDEtMTdqBwgBEgNNQURyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.011Z",
       "history": [
-        258,
-        244
+        218,
+        218,
+        253
       ]
     },
     {
@@ -374,10 +367,34 @@
       "return": "2027-03-24",
       "source": "Google Flights",
       "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTE1agcIARIDVExWcgcIARIDQkVSGh4SCjIwMjctMDMtMjRqBwgBEgNCRVJyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.543Z",
+      "foundAt": "2026-12-16T05:29:44.012Z",
       "history": [
         258,
+        258,
         258
+      ]
+    },
+    {
+      "id": "TLV-NAP",
+      "dest": "NAP",
+      "city": "Naples",
+      "country": "Italy",
+      "lat": 40.8517746,
+      "lng": 14.2681244,
+      "price": 261,
+      "avg90": null,
+      "bagFee": null,
+      "stops": 1,
+      "duration": "3h 35m",
+      "depart": "2027-01-16",
+      "return": "2027-01-23",
+      "source": "Google Flights",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE2agcIARIDVExWcgcIARIDTkFQGh4SCjIwMjctMDEtMjNqBwgBEgNOQVByBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.012Z",
+      "history": [
+        87,
+        86,
+        261
       ]
     },
     {
@@ -387,7 +404,7 @@
       "country": "Switzerland",
       "lat": 47.3768866,
       "lng": 8.541694,
-      "price": 265,
+      "price": 264,
       "avg90": null,
       "bagFee": null,
       "stops": 0,
@@ -396,10 +413,11 @@
       "return": "2027-01-03",
       "source": "Google Flights",
       "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI2agcIARIDVExWcgcIARIDWlJIGh4SCjIwMjctMDEtMDNqBwgBEgNaUkhyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.543Z",
+      "foundAt": "2026-12-16T05:29:44.012Z",
       "history": [
         266,
-        265
+        265,
+        264
       ]
     },
     {
@@ -418,9 +436,10 @@
       "return": "2027-02-05",
       "source": "Google Flights",
       "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDVExWcgcIARIDT1BPGh4SCjIwMjctMDItMDVqBwgBEgNPUE9yBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.543Z",
+      "foundAt": "2026-12-16T05:29:44.012Z",
       "history": [
         268,
+        267,
         267
       ]
     },
@@ -436,36 +455,38 @@
       "bagFee": null,
       "stops": 1,
       "duration": "6h 15m",
-      "depart": "2027-02-01",
-      "return": "2027-02-10",
+      "depart": "2027-01-18",
+      "return": "2027-01-27",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTAxagcIARIDVExWcgcIARIDTkNFGh4SCjIwMjctMDItMTBqBwgBEgNOQ0VyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.543Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE4agcIARIDVExWcgcIARIDTkNFGh4SCjIwMjctMDEtMjdqBwgBEgNOQ0VyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.013Z",
       "history": [
         275,
+        274,
         274
       ]
     },
     {
-      "id": "TLV-BCN",
-      "dest": "BCN",
-      "city": "Barcelona",
-      "country": "Spain",
-      "lat": 41.3874374,
-      "lng": 2.1686496,
-      "price": 284,
+      "id": "TLV-RAK",
+      "dest": "RAK",
+      "city": "Marrakesh",
+      "country": "Morocco",
+      "lat": 31.6225224,
+      "lng": -7.9898258,
+      "price": 293,
       "avg90": null,
       "bagFee": null,
       "stops": 1,
-      "duration": "4h 40m",
-      "depart": "2026-12-20",
-      "return": "2026-12-29",
+      "duration": "9h 20m",
+      "depart": "2027-02-05",
+      "return": "2027-02-12",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIwagcIARIDVExWcgcIARIDQkNOGh4SCjIwMjYtMTItMjlqBwgBEgNCQ05yBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.544Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTA1agcIARIDVExWcgcIARIDUkFLGh4SCjIwMjctMDItMTJqBwgBEgNSQUtyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.013Z",
       "history": [
-        285,
-        284
+        298,
+        299,
+        293
       ]
     },
     {
@@ -484,32 +505,34 @@
       "return": "2027-01-28",
       "source": "Google Flights",
       "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTIxagcIARIDVExWcgcIARIDQVJOGh4SCjIwMjctMDEtMjhqBwgBEgNBUk5yBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.544Z",
+      "foundAt": "2026-12-16T05:29:44.013Z",
       "history": [
         294,
+        293,
         293
       ]
     },
     {
-      "id": "TLV-RAK",
-      "dest": "RAK",
-      "city": "Marrakesh",
-      "country": "Morocco",
-      "lat": 31.6225224,
-      "lng": -7.9898258,
-      "price": 299,
+      "id": "TLV-BCN",
+      "dest": "BCN",
+      "city": "Barcelona",
+      "country": "Spain",
+      "lat": 41.3874374,
+      "lng": 2.1686496,
+      "price": 298,
       "avg90": null,
       "bagFee": null,
-      "stops": 1,
-      "duration": "9h 20m",
-      "depart": "2027-02-05",
-      "return": "2027-02-12",
+      "stops": 0,
+      "duration": "4h 40m",
+      "depart": "2026-12-21",
+      "return": "2026-12-30",
       "source": "Google Flights",
-      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTA1agcIARIDVExWcgcIARIDUkFLGh4SCjIwMjctMDItMTJqBwgBEgNSQUtyBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
-      "foundAt": "2026-12-15T06:28:56.544Z",
+      "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTIxagcIARIDVExWcgcIARIDQkNOGh4SCjIwMjYtMTItMzBqBwgBEgNCQ05yBwgBEgNUTFZAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD",
+      "foundAt": "2026-12-16T05:29:44.013Z",
       "history": [
-        298,
-        299
+        285,
+        284,
+        298
       ]
     }
   ]
